@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste</title>
+    <script src="api.js" defer></script>
+    <script src="catalogoJogos.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Procure seu jogo</h1>
+
+
+        <input type="text" id="jogos" placeholder="Ex: Valorant">
+        <button id="btn" onclick="Buscarjogos()">Pesquisar Jogo</button>
+
+        <!-- DIV QUE VAI ENGLOBAR TODAS AS 'divJogo' -->
+        <div id="divJogos">
+
+            <!-- DIV MODELO (PARA VER COMO SERÁ GERADA AS OUTRAS DIVS NA BUSCA OU NO CATÁLOGO) -->
+            <div class="divJogo">
+                <img src="" alt="" id="img">
+
+                <h1 id="name">nome:</h1>
+                <h2 id="platforms">Plataforma</h2>
+                <h3 id="genres">genero</h3>
+                <h4 id="tags"></h4>
+
+
+            </div>
+        </div>
+
+
+        <div id="resultado"></div>
+    </main>
+</body>
+
+</html>
